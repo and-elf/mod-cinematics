@@ -1,0 +1,24 @@
+#
+# mod-cinematics configuration
+#
+# A server-side cinematic runtime: bots/creatures as actors, an invisible flying "dolly" the
+# operator's client viewpoint is bound to as the camera, driven by a deterministic timeline.
+# The pure core reads none of these directly — the adapter snapshots them and injects them.
+#
+
+#
+#    Cinematics.Enable
+#        Description: Master switch. When 0, the world-tick driver is idle and commands do nothing.
+#        Default:     0 - (disabled)
+#
+
+Cinematics.Enable = 0
+
+#
+#    Cinematics.DollyEntry
+#        Description: creature_template entry used for the invisible flying camera "dolly". Ships in
+#                     data/sql (an invisible, immune, flying stalker). Override to use your own.
+#        Default:     990200
+#
+
+Cinematics.DollyEntry = 990200
